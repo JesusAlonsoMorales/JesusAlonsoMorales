@@ -79,6 +79,9 @@ Consum y en un surtido más corto.
 Las medidas DAX se pueden consultar en el modelo de Power BI, dentro de la
 carpeta `PowerBI/` del repositorio.
 
+📄 [Informe ejecutivo](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona/blob/main/docs/Informe_ejecutivo_Mercadona.pdf) ·
+[Memoria técnica](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona/blob/main/docs/Memoria_Proyecto_Jupiter.pdf)
+
 `Python (pandas)` · `Web scraping` · `Naive Bayes` · `Power BI` · `DAX` · `TypeScript`
 
 ### 🧾 [Modelo de partes de trabajo — coste de nómina e ingresos](https://github.com/JesusAlonsoMorales/Automatizacion-partes-de-trabajo)
