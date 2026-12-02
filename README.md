@@ -40,8 +40,9 @@ y cuadros de mando. He hecho seguimiento de planes operativos de hasta **100 M�
 en **Repsol** y en proyectos para **Red Eléctrica de España**.
 
 Ahora llevo esa visión de negocio al dato: modelado, automatización y
-programación para que la información llegue lista a quien decide. Estoy
-terminando un **Máster en Data Analytics** (finalización: diciembre de 2026).
+programación para que la información llegue lista a quien decide. Acabo de
+terminar el **Máster en Data Analytics** (Escuela PontIA, 2026) con un proyecto
+final de benchmarking de precios de Mercadona.
 
 ## 🧭 Qué aporto
 
@@ -54,9 +55,28 @@ terminando un **Máster en Data Analytics** (finalización: diciembre de 2026).
 
 **Uso habitual:** Power BI · SQL · Python · Excel avanzado · Power Query · Power Pivot · DAX · Power Automate
 
-**También he trabajado con:** Tableau · SAP · Oracle Primavera P6 · Salesforce · fundamentos de estadística y machine learning
+**También he trabajado con:** Tableau · SAP · Oracle Primavera P6 · Salesforce · TypeScript (visuales de Power BI) · web scraping · fundamentos de estadística y machine learning
 
 ## 📊 Proyectos
+
+### 🛒 [Proyecto Júpiter — Mercadona frente a Carrefour, Dia y Consum](https://jesusalonsomorales.github.io/#proyecto-jupiter) · *proyecto final de máster*
+
+Benchmarking de **precio, surtido y marca propia** de Mercadona frente a
+Carrefour, Dia y Consum (histórico 2021-22 y datos propios de 2026), en equipo
+de 4: 59.896 productos y 70.285 precios para responder a 9 preguntas de negocio.
+
+**Mi parte:** lideré el web scraping de Carrefour, la limpieza (7.248 precios y
+unidades corregidos) y la categorización común entre cadenas —una cascada de
+reglas con un clasificador **Naive Bayes** y umbrales validados, con un 96–100 %
+de acierto en una muestra revisada a mano—, las medidas DAX (comprobadas contra
+Python) y la app «Haz tu compra», un **visual propio de Power BI en TypeScript**.
+
+Conclusión: el precio no explica la fuga de clientes. Mercadona es la más barata
+en 18 de 20 comparaciones de categoría (índice 2026: Dia 124, Consum 145,
+Carrefour 169, con Mercadona = 100); el riesgo está en la marca blanca de Dia y
+Consum y en un surtido más corto.
+
+`Python (pandas)` · `Web scraping` · `Naive Bayes` · `Power BI` · `DAX` · `TypeScript`
 
 ### 🧾 [Modelo de partes de trabajo — coste de nómina e ingresos](https://github.com/JesusAlonsoMorales/Automatizacion-partes-de-trabajo)
 
@@ -87,14 +107,6 @@ reactivación.
 
 `MySQL` · `Funciones de ventana (RANK, NTILE, LAG)` · `CTEs` · `Procedimientos almacenados` · `Power BI` · `DAX`
 
-### 💼 Análisis del mercado laboral tech — *en curso*
-
-Proyecto end-to-end: extracción con Python → limpieza y unión de tablas →
-transformación en Power Query (con uso de MCP en el proceso) → análisis de
-tendencias en puestos tech.
-
-`Python` · `Power Query` · `MCP` — *se publicará al cerrar el análisis.*
-
 ## 💼 Experiencia
 
 | Empresa | Puesto | Periodo |
@@ -124,7 +136,7 @@ Información y Digitalización (TID) en Repsol.
 
 ## 🎓 Formación
 
-- **Máster en Data Analytics** — Escuela PontIA · finalización prevista diciembre 2026
+- **Máster en Data Analytics** — Escuela PontIA · 2026 · proyecto final: Proyecto Júpiter
 - **Doble Grado en ADE y Finanzas** — Universidad de Huelva (Facultad de CC. EE.) · 2012 – 2017
 - Power BI — Certificado (Udemy)
 
