@@ -59,7 +59,7 @@ final de benchmarking de precios de Mercadona.
 
 ## 📊 Proyectos
 
-### 🛒 [Proyecto Júpiter — Mercadona frente a Carrefour, Dia y Consum](https://jesusalonsomorales.github.io/#proyecto-jupiter) · *proyecto final de máster*
+### 🛒 [Proyecto Júpiter — Mercadona frente a Carrefour, Dia y Consum](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona) · *proyecto final de máster*
 
 Benchmarking de **precio, surtido y marca propia** de Mercadona frente a
 Carrefour, Dia y Consum (histórico 2021-22 y datos propios de 2026), en equipo
@@ -75,6 +75,9 @@ Conclusión: el precio no explica la fuga de clientes. Mercadona es la más bara
 en 18 de 20 comparaciones de categoría (índice 2026: Dia 124, Consum 145,
 Carrefour 169, con Mercadona = 100); el riesgo está en la marca blanca de Dia y
 Consum y en un surtido más corto.
+
+Las medidas DAX se pueden consultar en el modelo de Power BI, dentro de la
+carpeta `PowerBI/` del repositorio.
 
 `Python (pandas)` · `Web scraping` · `Naive Bayes` · `Power BI` · `DAX` · `TypeScript`
 
