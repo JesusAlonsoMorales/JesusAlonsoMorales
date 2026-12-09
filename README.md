@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/jesus-alonso-data-analyst.png" width="200" alt="Jesús Alonso · Data Analyst · Business Intelligence · Control de Gestión">
+  <img src="./assets/banner.png" width="100%" alt="Data Analyst · Business Intelligence · Control de Gestión">
 </p>
 
 <h1 align="center">Jesús Alonso</h1>
@@ -13,26 +13,27 @@
 
 <p align="center">
   <a href="https://jesusalonsomorales.github.io/">
-    <img src="https://img.shields.io/badge/🚀_Ver_portfolio_interactivo-22e5c0?style=for-the-badge&logoColor=white" alt="Ver portfolio interactivo">
+    <img src="https://img.shields.io/badge/Ver_portfolio_interactivo-B89B5E?style=for-the-badge" alt="Ver portfolio interactivo">
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Power%20Query-217346?style=flat&logo=microsoftexcel&logoColor=white">
-  <img src="https://img.shields.io/badge/Power%20Automate-0066FF?style=flat&logo=microsoftpowerautomate&logoColor=white">
+  <img src="https://img.shields.io/badge/Power%20BI-141414?style=flat-square&logo=powerbi&logoColor=B89B5E" alt="Power BI">
+  <img src="https://img.shields.io/badge/SQL-141414?style=flat-square&logo=postgresql&logoColor=B89B5E" alt="SQL">
+  <img src="https://img.shields.io/badge/Python-141414?style=flat-square&logo=python&logoColor=B89B5E" alt="Python">
+  <img src="https://img.shields.io/badge/Power%20Query-141414?style=flat-square&logo=microsoftexcel&logoColor=B89B5E" alt="Power Query">
+  <img src="https://img.shields.io/badge/Power%20Automate-141414?style=flat-square&logo=microsoftpowerautomate&logoColor=B89B5E" alt="Power Automate">
 </p>
 
 <p align="center">
-  📧 chus_alonsomorales@hotmail.com ·
-  <a href="https://www.linkedin.com/in/jes%C3%BAs-manuel-alonso-morales-064b7a15a">LinkedIn</a>
+  chus_alonsomorales@hotmail.com ·
+  <a href="https://www.linkedin.com/in/jes%C3%BAs-manuel-alonso-morales-064b7a15a">LinkedIn</a> ·
+  <a href="https://jesusalonsomorales.github.io/">Portfolio</a>
 </p>
 
 ---
 
-## 👋 Sobre mí
+## Sobre mí
 
 Vengo del control de gestión y las finanzas: más de nueve años transformando
 información financiera y operativa en presupuestos, KPIs, reporting a dirección
@@ -44,22 +45,22 @@ programación para que la información llegue lista a quien decide. Acabo de
 terminar el **Máster en Data Analytics** (Escuela PontIA, 2026) con un proyecto
 final de benchmarking de precios de Mercadona.
 
-## 🧭 Qué aporto
+## Qué aporto
 
 - Lectura de negocio: sé qué pregunta hay detrás de cada informe.
 - Análisis de desviaciones, tendencias y KPIs sobre datos financieros y operativos.
 - Modelado de datos y automatización de procesos de reporting.
 - Traducción de un requisito ambiguo a un modelo que se sostiene en el tiempo.
 
-## 🛠️ Stack
+## Stack
 
 **Uso habitual:** Power BI · SQL · Python · Excel avanzado · Power Query · Power Pivot · DAX · Power Automate
 
 **También he trabajado con:** Tableau · SAP · Oracle Primavera P6 · Salesforce · TypeScript (visuales de Power BI) · web scraping · fundamentos de estadística y machine learning
 
-## 📊 Proyectos
+## Proyectos
 
-### 🛒 [Proyecto Júpiter — Mercadona frente a Carrefour, Dia y Consum](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona) · *proyecto final de máster*
+### [Proyecto Júpiter — Mercadona frente a Carrefour, Dia y Consum](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona) · *proyecto final de máster*
 
 Benchmarking de **precio, surtido y marca propia** de Mercadona frente a
 Carrefour, Dia y Consum (histórico 2021-22 y datos propios de 2026), en equipo
@@ -79,12 +80,12 @@ Consum y en un surtido más corto.
 Las medidas DAX se pueden consultar en el modelo de Power BI, dentro de la
 carpeta `PowerBI/` del repositorio.
 
-📄 [Informe ejecutivo](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona/blob/main/docs/Informe_ejecutivo_Mercadona.pdf) ·
+[Informe ejecutivo](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona/blob/main/docs/Informe_ejecutivo_Mercadona.pdf) ·
 [Memoria técnica](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona/blob/main/docs/Memoria_Proyecto_Jupiter.pdf)
 
 `Python (pandas)` · `Web scraping` · `Naive Bayes` · `Power BI` · `DAX` · `TypeScript`
 
-### 🧾 [Modelo de partes de trabajo — coste de nómina e ingresos](https://github.com/JesusAlonsoMorales/Automatizacion-partes-de-trabajo)
+### [Modelo de partes de trabajo — coste de nómina e ingresos](https://github.com/JesusAlonsoMorales/Automatizacion-partes-de-trabajo)
 
 Automatiza el cálculo de coste de nómina e importe a facturar a partir de los
 partes de horas de una plantilla de campo: formulario → SharePoint → Power
@@ -94,11 +95,11 @@ Lo interesante no es solo el pipeline: el modelo usa una **doble clave**
 (`Key_nomina` / `Key_variable`) para que reclasificar cómo se factura un parte
 a un cliente **no altere el histórico de coste de personal** ya cerrado.
 
-▶ **[Panel de resultados en vivo](https://jesusalonsomorales.github.io/Automatizacion-partes-de-trabajo/)** (GitHub Pages, sin Excel)
+**[Panel de resultados en vivo](https://jesusalonsomorales.github.io/Automatizacion-partes-de-trabajo/)** (GitHub Pages, sin Excel)
 
 `Power Query (M)` · `Power Pivot` · `DAX` · `SharePoint` · `Power Automate`
 
-### 🗃️ [Portfolio de Analítica SQL + Power BI](https://github.com/JesusAlonsoMorales/sql-ecommerce-analytics)
+### [Portfolio de Analítica SQL + Power BI](https://github.com/JesusAlonsoMorales/sql-ecommerce-analytics)
 
 Base de datos de una tienda online (MySQL) con esquema normalizado, generación
 procedural de datos y consultas que responden preguntas de negocio reales:
@@ -113,7 +114,7 @@ reactivación.
 
 `MySQL` · `Funciones de ventana (RANK, NTILE, LAG)` · `CTEs` · `Procedimientos almacenados` · `Power BI` · `DAX`
 
-## 💼 Experiencia
+## Experiencia
 
 | Empresa | Puesto | Periodo |
 |---|---|---|
@@ -140,7 +141,7 @@ El Bosque; cartera de 20 M€ en proyectos para Red Eléctrica (ALTEN Spain); Pl
 Operativo anual de 100 M€ y portafolio de proyectos de Tecnología de la
 Información y Digitalización (TID) en Repsol.
 
-## 🎓 Formación
+## Formación
 
 - **Máster en Data Analytics** — Escuela PontIA · 2026 · proyecto final: Proyecto Júpiter
 - **Doble Grado en ADE y Finanzas** — Universidad de Huelva (Facultad de CC. EE.) · 2012 – 2017
