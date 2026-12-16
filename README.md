@@ -60,7 +60,7 @@ final de benchmarking de precios de Mercadona.
 
 ## Proyectos
 
-### [Proyecto Júpiter — Mercadona frente a Carrefour, Dia y Consum](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona) · *proyecto final de máster*
+### [Proyecto Júpiter — Mercadona frente a Carrefour, Dia y Consum](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona) · *proyecto final de máster · 10/10*
 
 Benchmarking de **precio, surtido y marca propia** de Mercadona frente a
 Carrefour, Dia y Consum (histórico 2021-22 y datos propios de 2026), en equipo
@@ -76,6 +76,10 @@ Conclusión: el precio no explica la fuga de clientes. Mercadona es la más bara
 en 18 de 20 comparaciones de categoría (índice 2026: Dia 124, Consum 145,
 Carrefour 169, con Mercadona = 100); el riesgo está en la marca blanca de Dia y
 Consum y en un surtido más corto.
+
+**Valoración:** calificación final de **10/10**. El tribunal de PontIA lo definió
+como un «proyecto de sobresaliente, riguroso, bien integrado y con gran valor
+técnico».
 
 Las medidas DAX se pueden consultar en el modelo de Power BI, dentro de la
 carpeta `PowerBI/` del repositorio.
@@ -143,7 +147,7 @@ Información y Digitalización (TID) en Repsol.
 
 ## Formación
 
-- **Máster en Data Analytics** — Escuela PontIA · 2026 · proyecto final: Proyecto Júpiter
+- **Máster en Data Analytics** — Escuela PontIA · 2026 · proyecto final: Proyecto Júpiter (calificación: 10/10)
 - **Doble Grado en ADE y Finanzas** — Universidad de Huelva (Facultad de CC. EE.) · 2012 – 2017
 - Power BI — Certificado (Udemy)
 
