@@ -56,7 +56,7 @@ final de benchmarking de precios de Mercadona.
 
 **Uso habitual:** Power BI · SQL · Python · Excel avanzado · Power Query · Power Pivot · DAX · Power Automate
 
-**También he trabajado con:** Tableau · SAP · Oracle Primavera P6 · Salesforce · TypeScript (visuales de Power BI) · web scraping · fundamentos de estadística y machine learning
+**También he trabajado con:** n8n · PostgreSQL · Docker · Tableau · SAP · Oracle Primavera P6 · Salesforce · TypeScript (visuales de Power BI) · web scraping · fundamentos de estadística y machine learning
 
 ## Proyectos
 
@@ -88,6 +88,20 @@ carpeta `PowerBI/` del repositorio.
 [Memoria técnica](https://github.com/JesusAlonsoMorales/proyecto-jupiter-mercadona/blob/main/docs/Memoria_Proyecto_Jupiter.pdf)
 
 `Python (pandas)` · `Web scraping` · `Naive Bayes` · `Power BI` · `DAX` · `TypeScript`
+
+### [Agente de IA y automatizaciones en n8n](https://github.com/JesusAlonsoMorales/agente-ia-powerbi-precios) · *ampliación propia del Proyecto Júpiter*
+
+Un agente con el que se **conversa con el modelo de precios** y que avisa cuando
+algo cambia:
+
+- **Informe automático:** cuando entran datos nuevos, recalcula las medidas en SQL,
+  las valida y envía un PDF ejecutivo por correo.
+- **Agente en Telegram:** responde preguntas en lenguaje natural con consultas SQL
+  de solo lectura.
+- **Alertas:** avisan cuando el índice de precios de una cadena o categoría varía un
+  10 % o más.
+
+`n8n` · `Claude` · `PostgreSQL` · `Docker` · `Telegram`
 
 ### [Modelo de partes de trabajo — coste de nómina e ingresos](https://github.com/JesusAlonsoMorales/Automatizacion-partes-de-trabajo)
 
@@ -122,7 +136,7 @@ reactivación.
 
 | Empresa | Puesto | Periodo |
 |---|---|---|
-| **SUMO, Servicios y Suministros** | Control de Gestión | Oct. 2024 – Sep. 2026 |
+| **SUMO, Servicios y Suministros** | Control de Gestión | Oct. 2024 – Dic. 2026 |
 | **Agrícola El Bosque** | Responsable de Compras y Análisis de Costes | Sep. 2023 – Oct. 2024 |
 | **Global Energy Services** | Control de Costes | Abr. 2022 – Sep. 2023 |
 | **ALTEN Spain** (cliente: Red Eléctrica de España) | Control, Análisis de Costes y Presupuestos | Jul. 2021 – Abr. 2022 |
@@ -147,7 +161,7 @@ Información y Digitalización (TID) en Repsol.
 
 ## Formación
 
-- **Máster en Data Analytics** — Escuela PontIA · 2026 · proyecto final: Proyecto Júpiter (calificación: 10/10)
+- **Máster en Data Analytics** — Escuela PontIA · dic. 2026 · proyecto final: Proyecto Júpiter (calificación: 10/10)
 - **Doble Grado en ADE y Finanzas** — Universidad de Huelva (Facultad de CC. EE.) · 2012 – 2017
 - Power BI — Certificado (Udemy)
 
