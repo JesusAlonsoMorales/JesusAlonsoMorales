@@ -56,7 +56,7 @@ final de benchmarking de precios de Mercadona.
 
 **Uso habitual:** Power BI · SQL · Python · Excel avanzado · Power Query · Power Pivot · DAX · Power Automate
 
-**También he trabajado con:** n8n · PostgreSQL · Docker · Tableau · SAP · Oracle Primavera P6 · Salesforce · TypeScript (visuales de Power BI) · web scraping · fundamentos de estadística y machine learning
+**También he trabajado con:** n8n · PostgreSQL · Docker · Tableau · SAP · Salesforce · TypeScript (visuales de Power BI) · web scraping · fundamentos de estadística y machine learning
 
 ## Proyectos
 
