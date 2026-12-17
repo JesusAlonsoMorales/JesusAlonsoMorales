@@ -162,7 +162,7 @@ Información y Digitalización (TID) en Repsol.
 ## Formación
 
 - **Máster en Data Analytics** — Escuela PontIA · dic. 2026 · proyecto final: Proyecto Júpiter (calificación: 10/10)
-- **Doble Grado en ADE y Finanzas** — Universidad de Huelva (Facultad de CC. EE.) · 2012 – 2017
+- **Estudios de Administración y Dirección de Empresas (ADE)** — Universidad de Huelva (Facultad de CC. EE.)
 - Power BI — Certificado (Udemy)
 
 ---
